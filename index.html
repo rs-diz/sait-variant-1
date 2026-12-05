@@ -11,7 +11,7 @@
 <body>
 
 <link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Onest:wght@300;400;500&display=swap">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Onest:wght@300;400;500&amp;family=Oswald:wght@400;500&amp;display=swap">
 <style>
 @font-face{font-family:"Vesna";src:url("assets/fonts/vesna.woff2") format("woff2");font-weight:400;font-style:normal;font-display:swap}
 @font-face{font-family:"Neutral Face";src:url("fonts/neutralface.otf") format("opentype");font-weight:400;font-style:normal;font-display:swap}
@@ -105,6 +105,7 @@ main{position:relative;z-index:1}
 .peek{position:fixed;left:0;top:0;width:220px;aspect-ratio:4/5;pointer-events:none;z-index:50;border-radius:4px;overflow:hidden;opacity:0;transform:translate(-50%,-50%) scale(.85);transition:opacity .25s ease,transform .25s ease;box-shadow:0 30px 60px -30px rgba(22,41,127,.5)}
 .peek.show{opacity:1;transform:translate(-50%,-50%) scale(1)}
 .peek img{width:100%;height:100%;object-fit:cover;object-position:top}
+.peek img[src$="/zoo-logo.webp"]{object-fit:contain;object-position:center;background:#f8f5eb;padding:24px}
 @media (hover:none){.peek{display:none}}
 
 /* ---------- 3. Cases ---------- */
@@ -238,7 +239,7 @@ h2{font-size:clamp(30px,5vw,76px);line-height:1.03;overflow-wrap:anywhere}
 
 
 @media(max-width:820px){.bar nav{display:flex;grid-row:2;grid-column:1/-1;gap:20px}}
-@media(max-width:560px){.hero{grid-template-rows:auto}.hero .stage{display:contents}.hero .l,.hero .r,.hero .hero-reel{margin:0 auto;padding-inline:24px}.hero .l{grid-row:3;padding-block:22px 16px;text-align:center}.hero .r{grid-column:auto;grid-row:4}.hero .hero-reel{grid-row:6;width:max-content;padding-bottom:30px}.hero .tagline{font-size:16px}.stats{gap:10px}.stats dd{font-size:15px}.stats dt{font-size:11px}.hero-action{grid-row:5;padding-block:22px}.headline{font-size:clamp(16px,5.05vw,28px);line-height:1.16}}
+@media(max-width:560px){.hero{grid-template-rows:auto}.hero .stage{display:contents}.hero .l,.hero .r,.hero .hero-reel{margin:0 auto;padding-inline:24px}.hero .l{grid-row:3;padding-block:22px 16px;text-align:center}.hero .r{grid-column:auto;grid-row:4}.hero .hero-reel{grid-row:6;width:max-content;padding-bottom:30px}.hero .tagline{font-size:16px}.stats{gap:10px}.stats dd{font-size:15px}.stats dt{font-size:11px}.hero-action{grid-row:5;padding-block:22px}.headline{font-size:clamp(19px,5.8vw,30px);line-height:1.16}}
 .badge{position:relative;width:min(100%,300px);aspect-ratio:1;margin:0 auto 6px}
 .badge svg{position:absolute;inset:0;width:100%;height:100%;animation:spin 28s linear infinite}
 .badge text{font:400 15.5px var(--f-body);letter-spacing:.18em;fill:var(--ink)}
@@ -249,7 +250,7 @@ h2{font-size:clamp(30px,5vw,76px);line-height:1.03;overflow-wrap:anywhere}
 /* Contrast, headings and service previews */
 :root{--ink:#F2F1F5;--muted:var(--ink);--mist:var(--ink);--soft:var(--ink);--blue:var(--ink);--blue-deep:var(--ink);--display:"Vesna","PT Vesna","Neutral Face",Arial,sans-serif}
 body{color:var(--ink)}
-h1,h2,h3,.portfolio .case__title,.sheet.blue h2{font-family:var(--display);color:var(--ink)}
+h1,h2,h3,.portfolio .case__title,.sheet.blue h2{font-family:"Oswald",var(--display);text-transform:uppercase;color:var(--ink)}
 .cap,.bar nav a,.stats dt,.hero-action p,.form-caption,.field label,.field input::placeholder,.case__status{color:var(--ink)}
 .bar nav a:hover,.portfolio .link:hover{font-weight:500}
 .stats dd{font-weight:500}
@@ -268,27 +269,13 @@ h1,h2,h3,.portfolio .case__title,.sheet.blue h2{font-family:var(--display);color
 }
 #useful,#included{--plate-bg:var(--bg)}
 #steps{--plate-bg:var(--paper)}
-#useful .plain-grid b{font-family:var(--display);font-weight:500}
+#useful .plain-grid b{font-family:"Oswald",var(--display);font-weight:500;text-transform:uppercase}
 #included .steps p,#steps .steps p{overflow-wrap:anywhere}
 #useful .plain-grid{gap:20px}
 #steps .steps{gap:16px}
 .about-grid .badge{width:min(100%,430px);margin:auto;overflow:hidden}
 .about-grid .badge__core img{width:100%;height:100%;object-fit:cover}
 .about-grid .badge text{fill:var(--ink);font-family:var(--body)}
-.svc-name{display:flex;align-items:center;justify-content:space-between;gap:12px}
-.service-sample{position:relative;display:flex;align-items:center;justify-content:center;flex:none;width:75px;height:55px;overflow:hidden;border:1px solid var(--line);border-radius:6px;background:#1e2348}
-.service-sample img{display:block;width:50px;height:44px;object-fit:contain}
-.service-sample--logo img{animation:service-logo 5.2s ease-in-out infinite}
-.service-sample--style{flex-wrap:wrap;align-content:center;gap:3px}
-.service-sample--style .sample-brand{width:100%;height:31px}
-.service-sample--style i{width:14px;height:7px;border-radius:2px;background:#f3de9f;animation:service-swatch 4.8s ease-in-out infinite}
-.service-sample--style i:nth-of-type(2){background:#9cadd4;animation-delay:.25s}
-.service-sample--style i:nth-of-type(3){background:#fff;animation-delay:.5s}
-.sample-page{width:25px;height:35px;position:absolute;border-radius:2px;background:linear-gradient(#1e2348,#1e2348) 5px 6px/15px 5px no-repeat,repeating-linear-gradient(to bottom,#6b7596 0 1px,transparent 1px 4px) 5px 15px/14px 13px no-repeat,#f2f1f5;animation:service-page 5.4s ease-in-out infinite}
-.sample-page+.sample-page{animation-delay:-2.7s}
-@keyframes service-logo{0%,100%{transform:scale(.88)}50%{transform:scale(1.1)}}
-@keyframes service-swatch{0%,100%{transform:translateY(0)}50%{transform:translateY(-3px)}}
-@keyframes service-page{0%,100%{transform:translateX(-13px) rotate(-8deg)}50%{transform:translateX(13px) rotate(8deg)}}
 .footer-email{padding-inline:clamp(16px,3vw,40px);container-type:inline-size}
 .laptop__screen img[src$="novolugovaya-desktop.webp"]{object-fit:contain;background:#1e2348}
 .footer-email .f-big{display:block;width:100%;margin-bottom:clamp(20px,4vw,56px);font-family:var(--body);font-size:9.1cqw;text-align:center;text-transform:none;white-space:nowrap;letter-spacing:-.045em}
@@ -302,7 +289,6 @@ h1,h2,h3,.portfolio .case__title,.sheet.blue h2{font-family:var(--display);color
   html{overflow-x:clip}
   #services .shead h2{font-size:clamp(20px,5.8vw,32px)}
   #included .steps,#steps .steps{grid-template-columns:1fr}
-  .svc-name{justify-content:flex-start}
 }
 
 
@@ -548,9 +534,9 @@ h1,h2,h3,.portfolio .case__title,.sheet.blue h2{font-family:var(--display);color
 <div class="shead"><h2><span>Решения</span> <span>для вашего бизнеса</span></h2><p>Подберём подходящий формат сайта с учётом ваших целей, задач и бюджета.</p></div><div class="svc-list"><a class="svc" href="#lead" data-goal="price_click" data-svc="Лендинг" data-img="img/cases/psychologist-kravtsova.jpg"><h3>Лендинг</h3><span class="what">Одностраничный сайт для продвижения услуги, продукта, эксперта или запуска рекламной кампании.</span><span class="price">от 25 000 ₽</span></a>
 <a class="svc" href="#lead" data-goal="price_click" data-svc="Многостраничный сайт" data-img="img/cases/maket.jpg"><h3>Многостраничный сайт</h3><span class="what">Комплексное решение для компаний с несколькими направлениями деятельности, услугами и большим объёмом информации.</span><span class="price">от 45 000 ₽</span></a>
 <a class="svc" href="#lead" data-goal="price_click" data-svc="Интернет-магазин" data-img="img/cases/ag.jpg"><h3>Интернет-магазин</h3><span class="what">Сайт с каталогом товаров, корзиной, оформлением заказов и возможностью подключения онлайн-оплаты.</span><span class="price">от 60 000 ₽</span></a>
-<a class="svc" href="#lead" data-goal="price_click" data-svc="Фирменный стиль"><h3 class="svc-name"><span>Фирменный стиль</span><span class="service-sample service-sample--style" aria-hidden="true"><img class="sample-brand" src="assets/zoo-logo.webp" alt="" loading="lazy"><i></i><i></i><i></i></span></h3><span class="what">Разработка единой визуальной концепции, которая помогает бизнесу выделяться, формировать узнаваемость и транслировать свои ценности.</span><span class="price">от 7 000 ₽</span></a>
-<a class="svc" href="#lead" data-goal="price_click" data-svc="Логотип"><h3 class="svc-name"><span>Логотип</span><span class="service-sample service-sample--logo" aria-hidden="true"><img src="assets/zoo-logo.webp" alt="" loading="lazy"></span></h3><span class="what">Индивидуальный логотип, отражающий характер, особенности и позиционирование вашего бизнеса.</span><span class="price">от 4 000 ₽</span></a>
-<a class="svc" href="#lead" data-goal="price_click" data-svc="Презентация или гайд"><h3 class="svc-name"><span>Презентации и гайды</span><span class="service-sample service-sample--guide" aria-hidden="true"><i class="sample-page"></i><i class="sample-page"></i></span></h3><span class="what">Дизайн презентаций, коммерческих предложений, обучающих материалов, гайдов и других digital-продуктов.</span><span class="price">Стоимость по запросу</span></a></div><div class="section-action"><p>Точная стоимость зависит от объёма, сложности и функционала проекта. После обсуждения задачи подготовлю индивидуальное предложение.</p><a class="btn" href="#lead" data-goal="price_click">Рассчитать стоимость <span class="arr" aria-hidden="true">↗</span></a></div>
+<a class="svc" href="#lead" data-goal="price_click" data-svc="Фирменный стиль" data-img="assets/novolugovaya-mobile.webp"><h3>Фирменный стиль</h3><span class="what">Разработка единой визуальной концепции, которая помогает бизнесу выделяться, формировать узнаваемость и транслировать свои ценности.</span><span class="price">от 7 000 ₽</span></a>
+<a class="svc" href="#lead" data-goal="price_click" data-svc="Логотип" data-img="assets/zoo-logo.webp"><h3>Логотип</h3><span class="what">Индивидуальный логотип, отражающий характер, особенности и позиционирование вашего бизнеса.</span><span class="price">от 4 000 ₽</span></a>
+<a class="svc" href="#lead" data-goal="price_click" data-svc="Презентация или гайд" data-img="assets/presentation-preview.webp"><h3>Презентации и гайды</h3><span class="what">Дизайн презентаций, коммерческих предложений, обучающих материалов, гайдов и других digital-продуктов.</span><span class="price">Стоимость по запросу</span></a></div><div class="section-action"><p>Точная стоимость зависит от объёма, сложности и функционала проекта. После обсуждения задачи подготовлю индивидуальное предложение.</p><a class="btn" href="#lead" data-goal="price_click">Рассчитать стоимость <span class="arr" aria-hidden="true">↗</span></a></div>
 </div></section>
 
 <section class="sheet grey" id="included"><div class="wrap">
