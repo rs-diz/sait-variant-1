@@ -239,6 +239,70 @@ h2{font-size:clamp(30px,5vw,76px);line-height:1.03;overflow-wrap:anywhere}
 
 @media(max-width:820px){.bar nav{display:flex;grid-row:2;grid-column:1/-1;gap:20px}}
 @media(max-width:560px){.hero{grid-template-rows:auto}.hero .stage{display:contents}.hero .l,.hero .r,.hero .hero-reel{margin:0 auto;padding-inline:24px}.hero .l{grid-row:3;padding-block:22px 16px;text-align:center}.hero .r{grid-column:auto;grid-row:4}.hero .hero-reel{grid-row:6;width:max-content;padding-bottom:30px}.hero .tagline{font-size:16px}.stats{gap:10px}.stats dd{font-size:15px}.stats dt{font-size:11px}.hero-action{grid-row:5;padding-block:22px}.headline{font-size:clamp(19px,5.8vw,30px)}}
+.badge{position:relative;width:min(100%,300px);aspect-ratio:1;margin:0 auto 6px}
+.badge svg{position:absolute;inset:0;width:100%;height:100%;animation:spin 28s linear infinite}
+.badge text{font:400 15.5px var(--f-body);letter-spacing:.18em;text-transform:uppercase;fill:var(--ink)}
+.badge__core{position:absolute;inset:20%;border-radius:50%;overflow:hidden;background:#2A2B29}
+.badge__core img{width:100%;height:100%;object-fit:cover}
+@keyframes spin{to{transform:rotate(360deg)}}
+
+/* Contrast, headings and service previews */
+:root{--ink:#F2F1F5;--muted:var(--ink);--mist:var(--ink);--soft:var(--ink);--blue:var(--ink);--blue-deep:var(--ink);--display:"Vesna","PT Vesna","Neutral Face",Arial,sans-serif}
+body{color:var(--ink)}
+h1,h2,h3,.portfolio .case__title,.sheet.blue h2{font-family:var(--display);color:var(--ink)}
+.cap,.bar nav a,.stats dt,.hero-action p,.form-caption,.field label,.field input::placeholder,.case__status{color:var(--ink)}
+.bar nav a:hover,.portfolio .link:hover{font-weight:500}
+.stats dd{font-weight:500}
+.btn,.btn:hover,.btn:focus-visible{background:linear-gradient(115deg,#fff 0%,#f2f1f5 52%,#d9d7df 100%);color:#1e201d}
+.btn::after{background:linear-gradient(105deg,transparent 30%,rgba(255,255,255,.75) 50%,transparent 70%)}
+.hero .stage{grid-template-columns:minmax(0,1fr) auto minmax(0,1fr);gap:clamp(14px,2.4vw,36px)}
+.hero .tagline{max-width:none;font-size:clamp(14px,1.18vw,18px)}
+.hero .tagline span{display:block;white-space:nowrap}
+#services .shead h2{font-size:clamp(28px,5vw,76px)}
+#useful .plain-grid>*,
+#included .steps>li,
+#steps .steps>li{
+  background:linear-gradient(var(--plate-bg),var(--plate-bg)) padding-box,linear-gradient(142deg,#fff9 0%,#c4c1cb30 52%,#f2f1f570 100%) border-box;
+  border:1px solid transparent;border-radius:14px;padding:clamp(16px,2vw,26px);min-width:0
+}
+#useful,#included{--plate-bg:var(--bg)}
+#steps{--plate-bg:var(--paper)}
+#useful .plain-grid b{font-family:var(--display);font-weight:500}
+#included .steps p,#steps .steps p{overflow-wrap:anywhere}
+#useful .plain-grid{gap:20px}
+#steps .steps{gap:16px}
+.about-grid .badge{width:min(100%,430px);margin:auto}
+.about-grid .badge__core img{width:100%;height:100%;object-fit:cover}
+.about-grid .badge text{fill:var(--ink);font-family:var(--body)}
+.svc-name{display:flex;align-items:center;justify-content:space-between;gap:12px}
+.service-sample{position:relative;display:flex;align-items:center;justify-content:center;flex:none;width:75px;height:55px;overflow:hidden;border:1px solid var(--line);border-radius:6px;background:#1e2348}
+.service-sample img{display:block;width:50px;height:44px;object-fit:contain}
+.service-sample--logo img{animation:service-logo 5.2s ease-in-out infinite}
+.service-sample--style{flex-wrap:wrap;align-content:center;gap:3px}
+.service-sample--style .sample-brand{width:100%;height:31px}
+.service-sample--style i{width:14px;height:7px;border-radius:2px;background:#f3de9f;animation:service-swatch 4.8s ease-in-out infinite}
+.service-sample--style i:nth-of-type(2){background:#9cadd4;animation-delay:.25s}
+.service-sample--style i:nth-of-type(3){background:#fff;animation-delay:.5s}
+.sample-page{width:25px;height:35px;position:absolute;border-radius:2px;background:linear-gradient(#1e2348,#1e2348) 5px 6px/15px 5px no-repeat,repeating-linear-gradient(to bottom,#6b7596 0 1px,transparent 1px 4px) 5px 15px/14px 13px no-repeat,#f2f1f5;animation:service-page 5.4s ease-in-out infinite}
+.sample-page+.sample-page{animation-delay:-2.7s}
+@keyframes service-logo{0%,100%{transform:scale(.88)}50%{transform:scale(1.1)}}
+@keyframes service-swatch{0%,100%{transform:translateY(0)}50%{transform:translateY(-3px)}}
+@keyframes service-page{0%,100%{transform:translateX(-13px) rotate(-8deg)}50%{transform:translateX(13px) rotate(8deg)}}
+.footer-email{padding-inline:clamp(16px,3vw,40px);container-type:inline-size}
+.laptop__screen img[src$="novolugovaya-desktop.webp"]{object-fit:contain;background:#1e2348}
+.footer-email .f-big{display:block;width:100%;margin-bottom:clamp(20px,4vw,56px);font-family:var(--body);font-size:9.1cqw;text-align:center;text-transform:none;white-space:nowrap;letter-spacing:-.045em}
+@media(max-width:1050px){.hero .stage{grid-template-columns:1fr 1fr}}
+@media(max-width:820px){.hero .tagline{font-size:clamp(12px,2vw,16px)}}
+@media(max-width:560px){
+  .hero .stage{display:contents}
+  .hero .tagline{font-size:clamp(12px,3.7vw,16px)}
+  .hero .l{padding-inline:10px}
+  .hero .tagline span{display:block;white-space:nowrap}
+  #included .steps,#steps .steps{grid-template-columns:1fr}
+  .svc-name{justify-content:flex-start}
+}
+
+
 </style>
 
 <!-- 1. Первый экран -->
@@ -251,7 +315,7 @@ h2{font-size:clamp(30px,5vw,76px);line-height:1.03;overflow-wrap:anywhere}
   <div class="wrap hero-title"><p class="cap">РАЗРАБОТКА САЙТОВ ПОД КЛЮЧ</p><h1 class="headline">Создаю сайты, которые отражают ценность вашего бизнеса, усиливают его позиционирование и помогают привлекать клиентов.</h1></div>
   <div class="wrap stage">
     <div class="l">
-      <p class="tagline">От структуры и текстов до дизайна, вёрстки и запуска. Работаем напрямую, без агентств и посредников.</p>
+      <p class="tagline"><span>От структуры и текстов до дизайна,</span> <span>вёрстки и запуска. Работаем напрямую,</span> <span>без агентств и посредников.</span></p>
     </div>
     <div class="hero-reel">
       <div class="reel" id="reel" aria-label="Примеры работ">
@@ -287,6 +351,22 @@ h2{font-size:clamp(30px,5vw,76px);line-height:1.03;overflow-wrap:anywhere}
     </article>
 <article class="case case--flip">
       <div class="case__stage">
+        <a class="laptop" href="https://rs-diz.github.io/metodica-lp1/" target="_blank" rel="noopener" aria-label="Открыть сайт Metodica">
+          <span class="laptop__lid"><span class="laptop__screen"><img src="assets/case-rs-diz-github-io-metodica-lp1-desktop.webp" alt="Сайт Metodica на компьютере" loading="lazy"></span></span>
+          <span class="laptop__base"></span>
+        </a>
+        <div class="phone" aria-hidden="true"><div class="phone__screen scroller"><img src="assets/case-rs-diz-github-io-metodica-lp1-mobile.webp" alt="" loading="lazy" decoding="async"></div></div>
+      </div>
+      <div class="case__text">
+        <p class="case__meta">Косметология</p>
+        <p class="case__status">Дизайн-концепция</p>
+        <h3 class="case__title">Metodica</h3>
+        <p class="case__about">Удаление купероза IPL – лендинг одной процедуры</p>
+        <a class="link" href="https://rs-diz.github.io/metodica-lp1/" target="_blank" rel="noopener">Открыть сайт <span aria-hidden="true">↗</span></a>
+      </div>
+    </article>
+<article class="case">
+      <div class="case__stage">
         <a class="laptop" href="https://k13akademy.ru" target="_blank" rel="noopener" aria-label="Открыть сайт К13 Академия">
           <span class="laptop__lid"><span class="laptop__screen"><img src="assets/k13-desktop.webp" alt="К13 Академия на компьютере" loading="lazy"></span></span>
           <span class="laptop__base"></span>
@@ -300,7 +380,7 @@ h2{font-size:clamp(30px,5vw,76px);line-height:1.03;overflow-wrap:anywhere}
         <a class="link" href="https://k13akademy.ru" target="_blank" rel="noopener">Открыть сайт <span aria-hidden="true">↗</span></a>
       </div>
     </article>
-<article class="case">
+<article class="case case--flip">
       <div class="case__stage">
         <a class="laptop" href="https://zoogost.tilda.ws" target="_blank" rel="noopener" aria-label="Открыть сайт На Новолуговой">
           <span class="laptop__lid"><span class="laptop__screen"><img src="assets/novolugovaya-desktop.webp" alt="На Новолуговой на компьютере" loading="lazy"></span></span>
@@ -315,7 +395,7 @@ h2{font-size:clamp(30px,5vw,76px);line-height:1.03;overflow-wrap:anywhere}
         <a class="link" href="https://zoogost.tilda.ws" target="_blank" rel="noopener">Открыть сайт <span aria-hidden="true">↗</span></a>
       </div>
     </article>
-<article class="case case--flip">
+<article class="case">
       <div class="case__stage">
         <a class="laptop" href="https://xn--80aakbeapfbdaikge7afoeo5an4af1x.xn--p1ai/" target="_blank" rel="noopener" aria-label="Открыть сайт Удаление эпоксидной затирки">
           <span class="laptop__lid"><span class="laptop__screen"><img src="assets/case-xn-80aakbeapfbdaikge7afoeo5an4af1x-xn-p1ai-desktop.webp" alt="Сайт Удаление эпоксидной затирки на компьютере" loading="lazy"></span></span>
@@ -330,7 +410,7 @@ h2{font-size:clamp(30px,5vw,76px);line-height:1.03;overflow-wrap:anywhere}
         <a class="link" href="https://xn--80aakbeapfbdaikge7afoeo5an4af1x.xn--p1ai/" target="_blank" rel="noopener">Открыть сайт <span aria-hidden="true">↗</span></a>
       </div>
     </article>
-<article class="case">
+<article class="case case--flip">
       <div class="case__stage">
         <a class="laptop" href="https://rs-diz.github.io/detskaya-mebel-demo/" target="_blank" rel="noopener" aria-label="Открыть сайт Ростомер">
           <span class="laptop__lid"><span class="laptop__screen"><img src="assets/case-rs-diz-github-io-detskaya-mebel-demo-desktop.webp" alt="Сайт Ростомер на компьютере" loading="lazy"></span></span>
@@ -346,7 +426,7 @@ h2{font-size:clamp(30px,5vw,76px);line-height:1.03;overflow-wrap:anywhere}
         <a class="link" href="https://rs-diz.github.io/detskaya-mebel-demo/" target="_blank" rel="noopener">Открыть сайт <span aria-hidden="true">↗</span></a>
       </div>
     </article>
-<article class="case case--flip">
+<article class="case">
       <div class="case__stage">
         <a class="laptop" href="https://rs-diz.github.io/aipai-demo/" target="_blank" rel="noopener" aria-label="Открыть сайт AIPAI">
           <span class="laptop__lid"><span class="laptop__screen"><img src="assets/case-rs-diz-github-io-aipai-demo-desktop.webp" alt="Сайт AIPAI на компьютере" loading="lazy"></span></span>
@@ -362,7 +442,7 @@ h2{font-size:clamp(30px,5vw,76px);line-height:1.03;overflow-wrap:anywhere}
         <a class="link" href="https://rs-diz.github.io/aipai-demo/" target="_blank" rel="noopener">Открыть сайт <span aria-hidden="true">↗</span></a>
       </div>
     </article>
-<article class="case">
+<article class="case case--flip">
       <div class="case__stage">
         <a class="laptop" href="https://rs-diz.github.io/basargin-demo/" target="_blank" rel="noopener" aria-label="Открыть сайт Basarg.in">
           <span class="laptop__lid"><span class="laptop__screen"><img src="assets/case-rs-diz-github-io-basargin-demo-desktop.webp" alt="Сайт Basarg.in на компьютере" loading="lazy"></span></span>
@@ -378,7 +458,7 @@ h2{font-size:clamp(30px,5vw,76px);line-height:1.03;overflow-wrap:anywhere}
         <a class="link" href="https://rs-diz.github.io/basargin-demo/" target="_blank" rel="noopener">Открыть сайт <span aria-hidden="true">↗</span></a>
       </div>
     </article>
-<article class="case case--flip">
+<article class="case">
       <div class="case__stage">
         <a class="laptop" href="https://rs-diz.github.io/ogonek-banket/" target="_blank" rel="noopener" aria-label="Открыть сайт Огонёк">
           <span class="laptop__lid"><span class="laptop__screen"><img src="assets/case-rs-diz-github-io-ogonek-banket-desktop.webp" alt="Сайт Огонёк на компьютере" loading="lazy"></span></span>
@@ -394,7 +474,7 @@ h2{font-size:clamp(30px,5vw,76px);line-height:1.03;overflow-wrap:anywhere}
         <a class="link" href="https://rs-diz.github.io/ogonek-banket/" target="_blank" rel="noopener">Открыть сайт <span aria-hidden="true">↗</span></a>
       </div>
     </article>
-<article class="case">
+<article class="case case--flip">
       <div class="case__stage">
         <a class="laptop" href="https://kasimova-26.tilda.ws/01" target="_blank" rel="noopener" aria-label="Открыть сайт Цветущий">
           <span class="laptop__lid"><span class="laptop__screen"><img src="assets/case-kasimova-26-tilda-ws-01-desktop.webp" alt="Сайт Цветущий на компьютере" loading="lazy"></span></span>
@@ -410,7 +490,7 @@ h2{font-size:clamp(30px,5vw,76px);line-height:1.03;overflow-wrap:anywhere}
         <a class="link" href="https://kasimova-26.tilda.ws/01" target="_blank" rel="noopener">Открыть сайт <span aria-hidden="true">↗</span></a>
       </div>
     </article>
-<article class="case case--flip">
+<article class="case">
       <div class="case__stage">
         <a class="laptop" href="https://rs-diz.github.io/pivovarovsky/" target="_blank" rel="noopener" aria-label="Открыть сайт Пивоваровский">
           <span class="laptop__lid"><span class="laptop__screen"><img src="assets/case-rs-diz-github-io-pivovarovsky-desktop.webp" alt="Сайт Пивоваровский на компьютере" loading="lazy"></span></span>
@@ -426,7 +506,7 @@ h2{font-size:clamp(30px,5vw,76px);line-height:1.03;overflow-wrap:anywhere}
         <a class="link" href="https://rs-diz.github.io/pivovarovsky/" target="_blank" rel="noopener">Открыть сайт <span aria-hidden="true">↗</span></a>
       </div>
     </article>
-<article class="case">
+<article class="case case--flip">
       <div class="case__stage">
         <a class="laptop" href="https://rs-diz.github.io/dl-beauty/" target="_blank" rel="noopener" aria-label="Открыть сайт DL Beauty">
           <span class="laptop__lid"><span class="laptop__screen"><img src="assets/case-rs-diz-github-io-dl-beauty-desktop.webp" alt="Сайт DL Beauty на компьютере" loading="lazy"></span></span>
@@ -442,23 +522,8 @@ h2{font-size:clamp(30px,5vw,76px);line-height:1.03;overflow-wrap:anywhere}
         <a class="link" href="https://rs-diz.github.io/dl-beauty/" target="_blank" rel="noopener">Открыть сайт <span aria-hidden="true">↗</span></a>
       </div>
     </article>
-<article class="case case--flip">
-      <div class="case__stage">
-        <a class="laptop" href="https://rs-diz.github.io/metodica-lp1/" target="_blank" rel="noopener" aria-label="Открыть сайт Metodica">
-          <span class="laptop__lid"><span class="laptop__screen"><img src="assets/case-rs-diz-github-io-metodica-lp1-desktop.webp" alt="Сайт Metodica на компьютере" loading="lazy"></span></span>
-          <span class="laptop__base"></span>
-        </a>
-        <div class="phone" aria-hidden="true"><div class="phone__screen scroller"><img src="assets/case-rs-diz-github-io-metodica-lp1-mobile.webp" alt="" loading="lazy" decoding="async"></div></div>
-      </div>
-      <div class="case__text">
-        <p class="case__meta">Косметология</p>
-        <p class="case__status">Дизайн-концепция</p>
-        <h3 class="case__title">Metodica</h3>
-        <p class="case__about">Удаление купероза IPL – лендинг одной процедуры</p>
-        <a class="link" href="https://rs-diz.github.io/metodica-lp1/" target="_blank" rel="noopener">Открыть сайт <span aria-hidden="true">↗</span></a>
-      </div>
-    </article></div></section>
-<section class="sheet " id="portfolio-cta"><div class="wrap">
+</div></section>
+<section class="sheet grey" id="portfolio-cta"><div class="wrap">
 <div class="shead"><h2>Следующим проектом может стать ваш сайт</h2></div><div class="section-action"><p>Расскажите о своём бизнесе, и я предложу подходящее решение под ваши задачи и бюджет.</p><a class="btn" href="#lead">Обсудить проект <span class="arr" aria-hidden="true">↗</span></a></div>
 </div></section>
 
@@ -477,12 +542,12 @@ h2{font-size:clamp(30px,5vw,76px);line-height:1.03;overflow-wrap:anywhere}
 </div></section>
 
 <section class="sheet " id="services"><div class="wrap">
-<div class="shead"><h2>Решения для вашего бизнеса</h2><p>Подберём подходящий формат сайта с учётом ваших целей, задач и бюджета.</p></div><div class="svc-list"><a class="svc" href="#lead" data-goal="price_click" data-svc="Лендинг" data-img="img/cases/psychologist-kravtsova.jpg"><h3>Лендинг</h3><span class="what">Одностраничный сайт для продвижения услуги, продукта, эксперта или запуска рекламной кампании.</span><span class="price">от 25 000 ₽</span></a>
+<div class="shead"><h2>Решения для вашего<br>бизнеса</h2><p>Подберём подходящий формат сайта с учётом ваших целей, задач и бюджета.</p></div><div class="svc-list"><a class="svc" href="#lead" data-goal="price_click" data-svc="Лендинг" data-img="img/cases/psychologist-kravtsova.jpg"><h3>Лендинг</h3><span class="what">Одностраничный сайт для продвижения услуги, продукта, эксперта или запуска рекламной кампании.</span><span class="price">от 25 000 ₽</span></a>
 <a class="svc" href="#lead" data-goal="price_click" data-svc="Многостраничный сайт" data-img="img/cases/maket.jpg"><h3>Многостраничный сайт</h3><span class="what">Комплексное решение для компаний с несколькими направлениями деятельности, услугами и большим объёмом информации.</span><span class="price">от 45 000 ₽</span></a>
 <a class="svc" href="#lead" data-goal="price_click" data-svc="Интернет-магазин" data-img="img/cases/ag.jpg"><h3>Интернет-магазин</h3><span class="what">Сайт с каталогом товаров, корзиной, оформлением заказов и возможностью подключения онлайн-оплаты.</span><span class="price">от 60 000 ₽</span></a>
-<a class="svc" href="#lead" data-goal="price_click" data-svc="Фирменный стиль"><h3>Фирменный стиль</h3><span class="what">Разработка единой визуальной концепции, которая помогает бизнесу выделяться, формировать узнаваемость и транслировать свои ценности.</span><span class="price">от 7 000 ₽</span></a>
-<a class="svc" href="#lead" data-goal="price_click" data-svc="Логотип"><h3>Логотип</h3><span class="what">Индивидуальный логотип, отражающий характер, особенности и позиционирование вашего бизнеса.</span><span class="price">от 4 000 ₽</span></a>
-<a class="svc" href="#lead" data-goal="price_click" data-svc="Презентация или гайд"><h3>Презентации и гайды</h3><span class="what">Дизайн презентаций, коммерческих предложений, обучающих материалов, гайдов и других digital-продуктов.</span><span class="price">Стоимость по запросу</span></a></div><div class="section-action"><p>Точная стоимость зависит от объёма, сложности и функционала проекта. После обсуждения задачи подготовлю индивидуальное предложение.</p><a class="btn" href="#lead" data-goal="price_click">Рассчитать стоимость <span class="arr" aria-hidden="true">↗</span></a></div>
+<a class="svc" href="#lead" data-goal="price_click" data-svc="Фирменный стиль"><h3 class="svc-name"><span>Фирменный стиль</span><span class="service-sample service-sample--style" aria-hidden="true"><img class="sample-brand" src="assets/zoo-logo.webp" alt="" loading="lazy"><i></i><i></i><i></i></span></h3><span class="what">Разработка единой визуальной концепции, которая помогает бизнесу выделяться, формировать узнаваемость и транслировать свои ценности.</span><span class="price">от 7 000 ₽</span></a>
+<a class="svc" href="#lead" data-goal="price_click" data-svc="Логотип"><h3 class="svc-name"><span>Логотип</span><span class="service-sample service-sample--logo" aria-hidden="true"><img src="assets/zoo-logo.webp" alt="" loading="lazy"></span></h3><span class="what">Индивидуальный логотип, отражающий характер, особенности и позиционирование вашего бизнеса.</span><span class="price">от 4 000 ₽</span></a>
+<a class="svc" href="#lead" data-goal="price_click" data-svc="Презентация или гайд"><h3 class="svc-name"><span>Презентации и гайды</span><span class="service-sample service-sample--guide" aria-hidden="true"><i class="sample-page"></i><i class="sample-page"></i></span></h3><span class="what">Дизайн презентаций, коммерческих предложений, обучающих материалов, гайдов и других digital-продуктов.</span><span class="price">Стоимость по запросу</span></a></div><div class="section-action"><p>Точная стоимость зависит от объёма, сложности и функционала проекта. После обсуждения задачи подготовлю индивидуальное предложение.</p><a class="btn" href="#lead" data-goal="price_click">Рассчитать стоимость <span class="arr" aria-hidden="true">↗</span></a></div>
 </div></section>
 
 <section class="sheet grey" id="included"><div class="wrap">
@@ -497,7 +562,11 @@ h2{font-size:clamp(30px,5vw,76px);line-height:1.03;overflow-wrap:anywhere}
 </div></section>
 
 <section class="sheet " id="about"><div class="wrap">
-<div class="about-grid"><img src="assets/vtphoto.webp" width="600" height="600" loading="lazy" alt="Сакина Касимова"><div><div class="shead"><h2>Ваш личный веб-дизайнер</h2></div><div class="about-copy"><p>Более двух лет создаю сайты для малого и среднего бизнеса. За это время работала над 50+ проектами в разных нишах - от онлайн-школ и экспертов до строительства, услуг и автомобильного бизнеса.</p><p>Самостоятельно веду проект от первого обсуждения до запуска сайта. Вы общаетесь напрямую со мной, без менеджеров и посредников.</p><p>Для меня важно, чтобы сайт не только красиво выглядел, но и отражал ценность вашего бизнеса, усиливал его позиционирование и решал конкретные задачи.</p></div><ul class="about-stats"><li>2+ года в веб-дизайне</li><li>50+ проектов</li><li>Работаю с бизнесом по всей России</li></ul><a class="btn" href="#lead">Обсудить проект <span class="arr" aria-hidden="true">↗</span></a></div></div>
+<div class="about-grid"><div class="badge" role="img" aria-label="Фото: Сакина">
+        <svg viewBox="0 0 300 300"><defs><path id="circ" d="M150,150 m-122,0 a122,122 0 1,1 244,0 a122,122 0 1,1 -244,0"/></defs>
+          <text><textPath href="#circ">Сайты на Тильде ★ Сайты на коде ★ Продвижение ★ </textPath></text></svg>
+        <div class="badge__core"><img src="assets/vtphoto.webp" alt="" width="600" height="600" loading="lazy" decoding="async"></div>
+      </div><div><div class="shead"><h2>Ваш личный веб-дизайнер</h2></div><div class="about-copy"><p>Более двух лет создаю сайты для малого и среднего бизнеса. За это время работала над 50+ проектами в разных нишах - от онлайн-школ и экспертов до строительства, услуг и автомобильного бизнеса.</p><p>Самостоятельно веду проект от первого обсуждения до запуска сайта. Вы общаетесь напрямую со мной, без менеджеров и посредников.</p><p>Для меня важно, чтобы сайт не только красиво выглядел, но и отражал ценность вашего бизнеса, усиливал его позиционирование и решал конкретные задачи.</p></div><ul class="about-stats"><li>2+ года в веб-дизайне</li><li>50+ проектов</li><li>Работаю с бизнесом по всей России</li></ul><a class="btn" href="#lead">Обсудить проект <span class="arr" aria-hidden="true">↗</span></a></div></div>
 </div></section>
 
 <section class="sheet grey" id="benefits"><div class="wrap">
@@ -530,11 +599,11 @@ h2{font-size:clamp(30px,5vw,76px);line-height:1.03;overflow-wrap:anywhere}
 </div></section>
 
 <section class="sheet blue" id="lead"><div class="wrap">
-<div class="lead-grid"><div><div class="shead"><h2>Обсудим ваш будущий сайт</h2></div><p>Расскажите о своём бизнесе и задачах. Подберём подходящий формат сайта, обсудим сроки и рассчитаем стоимость разработки.</p><p class="messengers"><a data-goal="telegram_click" href="https://t.me/sakina_web" target="_blank" rel="noopener">Telegram</a> · <a data-goal="whatsapp_click" href="https://wa.me/79188896809" target="_blank" rel="noopener">WhatsApp</a></p></div><form id="lead-form"><div class="field"><label for="f-name">Имя</label><input id="f-name" name="name" autocomplete="name" required></div><div class="field"><label for="f-contact">Телефон или Telegram</label><input id="f-contact" name="contact" autocomplete="tel" required></div><div class="field"><label for="f-service">Какая услуга нужна</label><select id="f-service" name="service" required><option value="" disabled selected>Выберите услугу</option><option value="Лендинг">Лендинг</option><option value="Многостраничный сайт">Многостраничный сайт</option><option value="Интернет-магазин">Интернет-магазин</option><option value="Фирменный стиль">Фирменный стиль</option><option value="Логотип">Логотип</option><option value="Презентация или гайд">Презентация или гайд</option><option value="Доработка существующего сайта">Доработка существующего сайта</option><option value="Пока не определился">Пока не определился</option></select></div><div class="field"><label for="f-task">Описание задачи (необязательно)</label><textarea id="f-task" name="task" rows="3"></textarea></div><label class="consent"><input name="consent" type="checkbox" required><span>Даю <a href="https://rs-diz.github.io/soglasie/">согласие на обработку персональных данных</a> и принимаю <a href="https://rs-diz.github.io/politika/">политику конфиденциальности</a></span></label><div><button class="btn" type="submit">Получить бесплатную консультацию</button><p class="form-caption">Обсудим ваш проект без обязательств.</p><p class="form-status" role="status"></p><a id="draft-link" hidden target="_blank" rel="noopener">Открыть заявку в WhatsApp</a></div></form></div>
+<div class="lead-grid"><div><div class="shead"><h2>Обсудим ваш будущий сайт</h2></div><p>Расскажите о своём бизнесе и задачах. Подберём подходящий формат сайта, обсудим сроки и рассчитаем стоимость разработки.</p><p class="messengers"><a data-goal="telegram_click" href="https://t.me/sakina_web" target="_blank" rel="noopener">Telegram</a> · <a data-goal="whatsapp_click" href="https://wa.me/79188896809" target="_blank" rel="noopener">WhatsApp</a> · <a data-goal="max_click" href="https://max.ru/u/f9LHodD0cOK1do-sed9O1LImbujyyiiDYI3Ce8hmCyld5-IC5t_XByDoylw" target="_blank" rel="noopener">MAX</a></p></div><form id="lead-form"><div class="field"><label for="f-name">Имя</label><input id="f-name" name="name" autocomplete="name" required></div><div class="field"><label for="f-contact">Телефон или Telegram</label><input id="f-contact" name="contact" autocomplete="tel" required></div><div class="field"><label for="f-service">Какая услуга нужна</label><select id="f-service" name="service" required><option value="" disabled selected>Выберите услугу</option><option value="Лендинг">Лендинг</option><option value="Многостраничный сайт">Многостраничный сайт</option><option value="Интернет-магазин">Интернет-магазин</option><option value="Фирменный стиль">Фирменный стиль</option><option value="Логотип">Логотип</option><option value="Презентация или гайд">Презентация или гайд</option><option value="Доработка существующего сайта">Доработка существующего сайта</option><option value="Пока не определился">Пока не определился</option></select></div><div class="field"><label for="f-task">Описание задачи (необязательно)</label><textarea id="f-task" name="task" rows="3"></textarea></div><label class="consent"><input name="consent" type="checkbox" required><span>Даю <a href="https://rs-diz.github.io/soglasie/">согласие на обработку персональных данных</a> и принимаю <a href="https://rs-diz.github.io/politika/">политику конфиденциальности</a></span></label><div><button class="btn" type="submit">Получить бесплатную консультацию</button><p class="form-caption">Обсудим ваш проект без обязательств.</p><p class="form-status" role="status"></p><a id="draft-link" hidden target="_blank" rel="noopener">Открыть заявку в WhatsApp</a></div></form></div>
 </div></section>
 
 </main>
-<footer><div class="wrap"><div class="f-top"><div><a class="f-big" href="#top">KASIMOVA WEBSITE</a><p>Индивидуальная разработка сайтов для бизнеса. От идеи и стратегии до дизайна и запуска.</p></div><div class="footer-nav"><a href="#cases">Портфолио</a><a href="#services">Услуги</a><a href="#about">Обо мне</a><a href="#steps">Этапы</a><a href="#faq">Вопросы</a><a href="#lead">Обсудить проект</a></div></div><div class="f-row"><a href="tel:+79188896809">+7 918 889-68-09</a><a href="mailto:bsakina2015@mail.ru">bsakina2015@mail.ru</a><a data-goal="telegram_click" href="https://t.me/sakina_web" target="_blank" rel="noopener">Telegram</a><a data-goal="whatsapp_click" href="https://wa.me/79188896809" target="_blank" rel="noopener">WhatsApp</a><a href="https://rs-diz.github.io/soglasie/">Согласие на обработку персональных данных</a><a href="https://rs-diz.github.io/politika/">Политика конфиденциальности</a></div></div></footer>
+<footer><div class="footer-email"><a class="f-big" href="mailto:bsakina2015@mail.ru">bsakina2015@mail.ru</a></div><div class="wrap"><div class="f-top"><div><p>Индивидуальная разработка сайтов для бизнеса. От идеи и стратегии до дизайна и запуска.</p></div><div class="footer-nav"><a href="#cases">Портфолио</a><a href="#services">Услуги</a><a href="#about">Обо мне</a><a href="#steps">Этапы</a><a href="#faq">Вопросы</a><a href="#lead">Обсудить проект</a></div></div><div class="f-row"><a href="tel:+79188896809">+7 918 889-68-09</a><a data-goal="telegram_click" href="https://t.me/sakina_web" target="_blank" rel="noopener">Telegram</a><a data-goal="whatsapp_click" href="https://wa.me/79188896809" target="_blank" rel="noopener">WhatsApp</a><a data-goal="max_click" href="https://max.ru/u/f9LHodD0cOK1do-sed9O1LImbujyyiiDYI3Ce8hmCyld5-IC5t_XByDoylw" target="_blank" rel="noopener">MAX</a><a href="https://rs-diz.github.io/soglasie/">Согласие на обработку персональных данных</a><a href="https://rs-diz.github.io/politika/">Политика конфиденциальности</a></div></div></footer>
 
 <script>
 // Первый экран: смена кейсов шторкой
