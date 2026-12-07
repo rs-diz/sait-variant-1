@@ -175,8 +175,8 @@ footer{background:var(--bg);position:relative;z-index:1;padding-block:72px 28px}
 .phone__screen{width:100%;height:100%;border-radius:23px;overflow:hidden;background:#fff;position:relative}
 .phone__screen::before{content:"";position:absolute;top:6px;left:50%;translate:-50% 0;width:34%;height:14px;border-radius:10px;background:#0E0E11;z-index:1}
 .case__meta{font:400 15px/1.3 var(--f-body);letter-spacing:.02em;color:var(--mist)}
-.case__title{font:400 clamp(34px,3.7vw,60px)/.95 var(--f-cond);hyphens:auto;overflow-wrap:break-word;margin:.2em 0 .35em}
-.case__title--nb{hyphens:manual;overflow-wrap:normal;font-size:clamp(30px,3.3vw,60px)}
+.case__text{container-type:inline-size}
+.case__title{font:400 clamp(20px,9cqi,48px)/1.08 var(--f-cond);margin:.2em 0 .35em}
 .case__about{max-width:32ch;color:var(--soft)}
 .portfolio .link{display:inline-flex;gap:10px;align-items:center;margin-top:26px;font:500 15px/1 var(--f-body);text-decoration:none;padding-bottom:6px;border-bottom:1px solid currentColor;transition:gap .25s}
 .portfolio .link:hover{gap:16px}
@@ -361,7 +361,7 @@ a.btn{display:flex;width:100%}
       </div>
       <div class="case__text">
         <p class="case__meta">Онлайн-школа, многостраничный сайт</p>
-        <h3 class="case__title case__title--nb">Школа<br>Маргариты<br>Минеевой</h3>
+        <h3 class="case__title"><span>Школа Маргариты Минеевой</span></h3>
         <p class="case__about">Авторская школа духовного развития: курсы, услуги, магазин и&nbsp;библиотека в&nbsp;едином стиле</p>
         <a class="link" href="https://mineevamargarita.ru/" target="_blank" rel="noopener">Открыть сайт <span aria-hidden="true">↗</span></a>
       </div>
@@ -377,7 +377,7 @@ a.btn{display:flex;width:100%}
       <div class="case__text">
         <p class="case__meta">Косметология</p>
         <p class="case__status">Дизайн-концепция</p>
-        <h3 class="case__title">Metodica</h3>
+        <h3 class="case__title"><span>Metodica</span></h3>
         <p class="case__about">Удаление купероза IPL – лендинг одной процедуры</p>
         <a class="link" href="https://rs-diz.github.io/metodica-lp1/" target="_blank" rel="noopener">Открыть сайт <span aria-hidden="true">↗</span></a>
       </div>
@@ -392,7 +392,7 @@ a.btn{display:flex;width:100%}
       </div>
       <div class="case__text">
         <p class="case__meta">Автоспорт, корпоративный сайт</p>
-        <h3 class="case__title">К13 Академия</h3>
+        <h3 class="case__title"><span>К13 Академия</span></h3>
         <p class="case__about">Корпоративный сайт для компании, объединяющей автоспорт, испытания техники и совместные проекты с производителями и партнёрами.</p><p class="case__about">Задача сайта - представить направления деятельности компании, её проекты и возможности сотрудничества.</p>
         <a class="link" href="https://k13akademy.ru" target="_blank" rel="noopener">Открыть сайт <span aria-hidden="true">↗</span></a>
       </div>
@@ -407,7 +407,7 @@ a.btn{display:flex;width:100%}
       </div>
       <div class="case__text">
         <p class="case__meta">Сайт-визитка, разработка логотипа</p>
-        <h3 class="case__title">На Новолуговой</h3>
+        <h3 class="case__title"><span>На Новолуговой</span></h3>
         <p class="case__about">Сайт для зоогостиницы с индивидуальным визуальным стилем и авторским логотипом, главными героями которого стали собака Лилу и кошка.</p><p class="case__about">Задача сайта - сформировать доверие владельцев животных, познакомить их с услугами и условиями размещения питомцев.</p>
         <a class="link" href="https://zoogost.tilda.ws" target="_blank" rel="noopener">Открыть сайт <span aria-hidden="true">↗</span></a>
       </div>
@@ -422,7 +422,7 @@ a.btn{display:flex;width:100%}
       </div>
       <div class="case__text">
         <p class="case__meta">Ремонт плитки, Москва и СПб</p>
-        <h3 class="case__title">Удаление эпоксидной затирки</h3>
+        <h3 class="case__title"><span>Удаление эпоксидной затирки</span></h3>
         <p class="case__about">Авторская методика: очистка плитки от затирки без демонтажа</p>
         <a class="link" href="https://xn--80aakbeapfbdaikge7afoeo5an4af1x.xn--p1ai/" target="_blank" rel="noopener">Открыть сайт <span aria-hidden="true">↗</span></a>
       </div>
@@ -438,7 +438,7 @@ a.btn{display:flex;width:100%}
       <div class="case__text">
         <p class="case__meta">Детская мебель</p>
         <p class="case__status">Дизайн-концепция</p>
-        <h3 class="case__title">Ростомер</h3>
+        <h3 class="case__title"><span>Ростомер</span></h3>
         <p class="case__about">Кровати-домики и растущие парты – подбор мебели под рост ребёнка</p>
         <a class="link" href="https://rs-diz.github.io/detskaya-mebel-demo/" target="_blank" rel="noopener">Открыть сайт <span aria-hidden="true">↗</span></a>
       </div>
@@ -454,7 +454,7 @@ a.btn{display:flex;width:100%}
       <div class="case__text">
         <p class="case__meta">Внедрение ИИ</p>
         <p class="case__status">Дизайн-концепция</p>
-        <h3 class="case__title">AIPAI</h3>
+        <h3 class="case__title"><span>AIPAI</span></h3>
         <p class="case__about">AI-агенты и чат-боты для бизнеса, пилот за 2–4 недели</p>
         <a class="link" href="https://rs-diz.github.io/aipai-demo/" target="_blank" rel="noopener">Открыть сайт <span aria-hidden="true">↗</span></a>
       </div>
@@ -470,7 +470,7 @@ a.btn{display:flex;width:100%}
       <div class="case__text">
         <p class="case__meta">Климатическая техника, Новосибирск</p>
         <p class="case__status">Дизайн-концепция</p>
-        <h3 class="case__title">Basarg.in</h3>
+        <h3 class="case__title"><span>Basarg.in</span></h3>
         <p class="case__about">Кондиционеры и бризеры с монтажом за один день</p>
         <a class="link" href="https://rs-diz.github.io/basargin-demo/" target="_blank" rel="noopener">Открыть сайт <span aria-hidden="true">↗</span></a>
       </div>
@@ -486,7 +486,7 @@ a.btn{display:flex;width:100%}
       <div class="case__text">
         <p class="case__meta">Банкетный зал, Краснодар</p>
         <p class="case__status">Дизайн-концепция</p>
-        <h3 class="case__title">Огонёк</h3>
+        <h3 class="case__title"><span>Огонёк</span></h3>
         <p class="case__about">Банкеты на 25 и 60 гостей, заявка сразу в WhatsApp</p>
         <a class="link" href="https://rs-diz.github.io/ogonek-banket/" target="_blank" rel="noopener">Открыть сайт <span aria-hidden="true">↗</span></a>
       </div>
@@ -502,7 +502,7 @@ a.btn{display:flex;width:100%}
       <div class="case__text">
         <p class="case__meta">Флористика и декор</p>
         <p class="case__status">Дизайн-концепция</p>
-        <h3 class="case__title">Цветущий</h3>
+        <h3 class="case__title"><span>Цветущий</span></h3>
         <p class="case__about">Цветочные композиции и оформление помещений цветами</p>
         <a class="link" href="https://kasimova-26.tilda.ws/01" target="_blank" rel="noopener">Открыть сайт <span aria-hidden="true">↗</span></a>
       </div>
@@ -518,7 +518,7 @@ a.btn{display:flex;width:100%}
       <div class="case__text">
         <p class="case__meta">Конно-спортивный комплекс, Иркутск</p>
         <p class="case__status">Дизайн-концепция</p>
-        <h3 class="case__title">Пивоваровский</h3>
+        <h3 class="case__title"><span>Пивоваровский</span></h3>
         <p class="case__about">Прокат, иппотерапия и пробное занятие под Иркутском</p>
         <a class="link" href="https://rs-diz.github.io/pivovarovsky/" target="_blank" rel="noopener">Открыть сайт <span aria-hidden="true">↗</span></a>
       </div>
@@ -534,7 +534,7 @@ a.btn{display:flex;width:100%}
       <div class="case__text">
         <p class="case__meta">Маникюр и педикюр</p>
         <p class="case__status">Дизайн-концепция</p>
-        <h3 class="case__title">DL Beauty</h3>
+        <h3 class="case__title"><span>DL Beauty</span></h3>
         <p class="case__about">Студия маникюра: услуги, мастера и бесплатная консультация</p>
         <a class="link" href="https://rs-diz.github.io/dl-beauty/" target="_blank" rel="noopener">Открыть сайт <span aria-hidden="true">↗</span></a>
       </div>
